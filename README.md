@@ -27,9 +27,9 @@ Alongside the PhD, I build **reproducible, FAIR-aligned data pipelines** 🐍 fo
 *\* Corresponding author. Full list on [Google Scholar](https://scholar.google.com.au/citations?user=IIbvtFUAAAAJ&hl=en).*
 
 **Peer-reviewed**
-- **Liu, X.**\*, Fraser, A.D., Tilling, R.L., Heil, P. & Corney, S.P. (2026). Robust Regional Contrast but Penetration-Sensitive Snow Thickness over Sea Ice from Multi-Winter Antarctic CRYO2ICE Observations. *Earth and Space Science*, 13 (8), e2026EA005247. [DOI](https://doi.org/10.1029/2026EA005247)<br/>
-- **Liu, X.**\*, Yang, C. & Chen, Y. (2026). Standing Meanders of the Antarctic Circumpolar Current: Evidence for Ridge-Controlled Eddy Saturation. *Journal of Geophysical Research: Oceans*, 131 (2), e2025JC023527. [DOI](https://doi.org/10.1029/2025JC023527)<br/>
-- **Liu, X.**\*, Meyer, A. & Chapman, C.C. (2024). Characteristics and Trends of the Campbell Plateau Meander in the Southern Ocean: 1993-2020. *Journal of Geophysical Research: Oceans*, 129 (2), e2023JC019876. [DOI](https://doi.org/10.1029/2023JC019876)
+- **Liu, X.**\*, Fraser, A.D., Tilling, R.L., Heil, P. & Corney, S.P. (2026). Robust Regional Contrast but Penetration-Sensitive Snow Thickness over Sea Ice from Multi-Winter Antarctic CRYO2ICE Observations. *Earth and Space Science*, 13(8), e2026EA005247. [DOI](https://doi.org/10.1029/2026EA005247)<br/>
+- **Liu, X.**\*, Yang, C. & Chen, Y. (2026). Standing Meanders of the Antarctic Circumpolar Current: Evidence for Ridge-Controlled Eddy Saturation. *Journal of Geophysical Research: Oceans*, 131(2), e2025JC023527. [DOI](https://doi.org/10.1029/2025JC023527)<br/>
+- **Liu, X.**\*, Meyer, A. & Chapman, C.C. (2024). Characteristics and Trends of the Campbell Plateau Meander in the Southern Ocean: 1993-2020. *Journal of Geophysical Research: Oceans*, 129(2), e2023JC019876. [DOI](https://doi.org/10.1029/2023JC019876)
 
 **Under review**
 - **Liu, X.**\*, Tilling, R.L., Corney, S.P., Fraser, A.D. & Heil, P. (2026). Antarctic Sea-Ice Freeboard from Envisat and CryoSat-2: Attributing Inter-Product Spread to Snow Assumptions and Radar-Retrieval Baselines. *The Cryosphere*. [Preprint](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-662/#discussion)<br/>

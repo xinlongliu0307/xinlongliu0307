@@ -33,7 +33,7 @@ Alongside the PhD, I build **reproducible, FAIR-aligned data pipelines** 🐍 fo
 - **Liu, X.**\*, Meyer, A. & Chapman, C.C. (2024). Characteristics and Trends of the Campbell Plateau Meander in the Southern Ocean: 1993-2020. *Journal of Geophysical Research: Oceans*, 129(2), e2023JC019876. [DOI](https://doi.org/10.1029/2023JC019876)
 
 **Under review**
-- **Liu, X.**\*, Tilling, R.L., Fraser, A.D., Corney, S.P. & Heil, P. (2026). Bulk Sea-Ice Density and Ku-Band Penetration Co-Dominate the Parametric Uncertainty of Antarctic Sea-Ice Thickness Retrieval From Coupled Laser-Radar Altimetry.
+- **Liu, X.**\*, Tilling, R.L., Fraser, A.D., Corney, S.P. & Heil, P. (2026). Sea-Ice Density and Ku-Band Penetration Co-Dominate the Uncertainty of Antarctic Sea-Ice Thickness Retrieval From ICESat-2 and CryoSat-2.
 - Ma, X., Shi, J.\*, Holbrook, N.J., **Liu, X.**, Zhong, R., Mandal, M., Zhou, T., Hu, X. & Yang, Q. (2026). Australian East Coast Lows Remotely Intensify the Amundsen Sea Low during the Austral Cool Season. *Journal of Geophysical Research: Atmospheres*.
 
 **White papers and science plans** *(not peer-reviewed)*

@@ -62,6 +62,9 @@ Alongside the PhD, I build **reproducible, FAIR-aligned data pipelines** 🐍 fo
   - PhD research retrieving freeboard, snow depth, and sea-ice thickness from CryoSat-2, ICESat-2, Envisat, and CRYO2ICE
   - Gridded circumpolar products and uncertainty budgets built on the NCI Gadi HPC in Python (xarray, cartopy)
 
+- **🧩Abstract Reviewer, [AMOS 2027](https://www.amos.org.au/) Session A7: Antarctic and Polar Climate** *(10.2026)*<br/>
+  - Reviewed 14 abstracts on ice–ocean interaction, sea ice, Southern Ocean circulation, atmospheric rivers, and polar–mid-latitude teleconnections, assessing quality, presentation format, and session fit
+
 - **🧩Early-Career Group Reviewer, IPCC AR7 WGI**<br/>
   - Contributing review comments on the Working Group I assessment cycle
 
